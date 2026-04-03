@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <button class="dark-btn" onclick="toggleDarkMode()">🌙</button>
+
+    <h1>Task Manager</h1>
+
+    <!-- Progress -->
+    <div class="progress-container">
+        <div id="progressBar">0%</div>
+    </div>
+
+    <!-- Inputs -->
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <input type="date" id="dueDate">
+    <button onclick="addTask()">Add Task</button>
+
+    <ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
